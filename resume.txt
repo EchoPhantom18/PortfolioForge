@@ -1,0 +1,49 @@
+Alex Rivera
+Senior Cloud & Full Stack Engineer
+Email: alexrivers123 | Phone: 123-382-9102 | San Francisco, CA
+LinkedIn: https://linkedin.com/in/alexrivera-dev | GitHub: https://github.com/alexrivera-dev
+
+SUMMARY
+Results-driven Senior Full Stack & Cloud Infrastructure Engineer with 7+ years of experience designing, scaling, and maintaining high-availability web applications and distributed backend microservices. Proven track record of architecting event-driven cloud systems, reducing infrastructure costs by 35%, and mentoring cross-functional engineering teams.
+
+SKILLS
+- Programming Languages: Python, TypeScript, JavaScript, Go, SQL
+- Frameworks & Libraries: React, Next.js, FastApi, Django, Node.js, Express
+- Cloud & Infrastructure: AWS (EC2, Lambda, S3, ECS), Docker, Kubernetes, Terraform, PostgreSQL, Redis
+- Tools & Practices: Git, GitHub Actions, CI/CD, Agile/Scrum, System Design, REST APIs, Microservices
+
+WORK EXPERIENCE
+
+Senior Cloud Engineer | Apex Tech Solutions | San Francisco, CA
+March 2022 - Present
+- Architected and deployed microservices backend infrastructure using Python (FastAPI) and AWS ECS, handling 15,000 requests per minute with 99.99% uptime.
+- Optimized PostgreSQL database indexes and query caching using Redis, decreasing API response latency by 45%.
+- Implemented automated CI/CD pipelines via GitHub Actions and Terraform, reducing deployment cycle times from 3 hours to 15 minutes.
+- Led technical design reviews and mentored 4 junior engineers on backend security best practices and test-driven development.
+
+Full Stack Engineer | CloudWave Systems | Austin, TX
+June 2019 - February 2022
+- Developed responsive web interfaces using React, TypeScript, and Tailwind CSS, increasing user session length by 28%.
+- Designed asynchronous task processing queues using Python, Celery, and Redis for batch processing 500k daily user metrics.
+- Integrated Stripe billing APIs and OAuth2 authentication workflows for enterprise SaaS platform users.
+
+PROJECTS
+
+Distributed Event Broker
+- Built an open-source event-driven messaging service in Go and Python supporting pub/sub messaging with sub-10ms delivery latency.
+- Technologies: Go, Python, Docker, WebSockets
+
+Smart Resume Synthesizer
+- Created a CLI tool that parses raw text documents and structures them into standardized JSON data models.
+- Technologies: Python, FastAPI, Pydantic, pytest
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Texas at Austin | Austin, TX
+Graduated: May 2019
+
+ACHIEVEMENTS
+- Awarded "Engineer of the Quarter" at Apex Tech Solutions (Q3 2023) for outstanding infrastructure cost reduction.
+- Published author of open-source Python library with 1,200+ GitHub stars.
+- AWS Certified Solutions Architect – Associate (2023).

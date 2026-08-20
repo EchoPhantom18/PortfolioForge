@@ -1,0 +1,20 @@
+# Environment variables & secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+.pytest_cache/
+
+# Generated deliverables
+portfolio.html
+
+# Database & local dev files
+dev.db
+node_modules/
+.next/
